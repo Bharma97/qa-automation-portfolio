@@ -38,5 +38,5 @@ This portfolio contains independently shareable demonstrations and sample QA art
 ## Connect
 
 - GitHub: https://github.com/Bharma97
-- LinkedIn: 
-- Email: [Add professional email]
+- LinkedIn: https://www.linkedin.com/in/bharmagowda-b-s-b45943178/
+- Email: bharmagowdabs06@gmail.com
