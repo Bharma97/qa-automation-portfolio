@@ -1,59 +1,109 @@
-# QA Automation Engineer | Bharma Gowda
+# QA Automation Engineer | Bharmagowda B S
 
 > **Engineering quality through practical test automation.**
 
-Welcome to my QA engineering portfolio. This repository brings together my testing approach, technical skills, project documentation, sample test artifacts, and links to automation frameworks.
+Welcome to my QA Engineering Portfolio. This repository showcases my professional background, technical skills, testing methodologies, automation framework designs, and sample QA documentation.
 
-I focus on building maintainable test automation and delivering clear, useful quality feedback across web, API, and mobile applications.
+I focus on building maintainable automation solutions and delivering actionable quality feedback across web, API, and mobile applications.
 
-## At a glance
+## At a Glance
 
-- **Experience:** 5+ years in QA (as stated in my professional profile)
-- **Focus areas:** Functional testing, automation, API testing, mobile testing, and quality engineering
-- **Automation technologies:** Selenium, Java, TestNG, REST Assured, Appium, and Playwright
-- **Engineering practices:** Page Object Model, reusable utilities, test data management, reporting, version control, and CI/CD
-
-## Portfolio sections
-
-| Section | What you'll find |
+| Area | Details |
 |---|---|
-| [About me](profile/about-me.md) | Professional summary and working approach |
-| [Technical skills](skills/technical-skills.md) | Tools, technologies, and areas of knowledge |
-| [Testing expertise](skills/testing-expertise.md) | Testing types, techniques, and quality practices |
-| [Web automation](projects/web-automation.md) | Selenium + Java + TestNG project |
-| [API automation](projects/api-automation.md) | REST Assured project overview |
-| [Mobile automation](projects/mobile-automation.md) | Appium project overview |
-| [Playwright automation](projects/playwright-automation.md) | Playwright project overview |
-| [Test case samples](test-documentation/test-case-samples.md) | Example test scenarios |
-| [Bug report samples](test-documentation/bug-report-samples.md) | Defect reporting examples |
-| [Test strategy](test-documentation/test-strategy.md) | Sample project test strategy |
-| [Execution report](reports/sample-execution-report.md) | Clearly labelled sample report format |
+| **Experience** | 6+ years in Quality Assurance |
+| **Primary Focus** | Functional Testing, Automation Testing, API Testing, Mobile Testing |
+| **Programming** | Java, JavaScript, TypeScript |
+| **Web Automation** | Selenium WebDriver, Playwright |
+| **API Automation** | REST Assured, Postman |
+| **Mobile Automation** | Appium |
+| **BDD & Test Frameworks** | Cucumber, Gherkin, TestNG |
+| **Build & Dependency Management** | Maven, npm |
+| **Engineering Practices** | Page Object Model, Data-Driven Testing, Hybrid Frameworks, CI/CD, Reporting |
 
-## Featured repositories
+## Portfolio Structure
 
-Add links here as each framework repository is published and verified.
+This repository is organised into the following sections.
 
-- **Selenium Java TestNG:** [Add repository URL]
-- **REST Assured API:** [Add repository URL]
-- **Appium Mobile:** [Add repository URL]
-- **Playwright:** [Add repository URL]
+### 1. Professional Profile
 
-## How I approach quality
+| Document | Description |
+|---|---|
+| [About Me](profile/about-me.md) | Professional summary, experience, and working approach |
 
-1. Understand the user journey and business risk.
-2. Review requirements and identify test conditions.
-3. Prioritise meaningful functional, negative, boundary, and regression scenarios.
-4. Automate stable, repeatable checks where automation adds value.
-5. Make results actionable through clear evidence and defect reports.
-6. Maintain tests so that they remain reliable as the product evolves.
+### 2. Technical Skills
+
+| Document | Description |
+|---|---|
+| [Technical Skills](skills/technical-skills.md) | Programming languages, automation tools, frameworks, and technologies |
+| [Testing Expertise](skills/testing-expertise.md) | Testing methodologies, techniques, and quality engineering practices |
+
+### 3. Automation Projects
+
+| Project | Technology | Description |
+|---|---|---|
+| [Web Automation](projects/web-automation.md) | Selenium, Java, Cucumber, Gherkin, TestNG, Maven | Web UI automation using a BDD-based hybrid framework |
+| [API Automation](projects/api-automation.md) | REST Assured, Java, Maven | API validation, positive and negative testing, and automation |
+| [Mobile Automation](projects/mobile-automation.md) | Appium, Java, TestNG | Android and iOS application automation |
+| [Playwright Automation](projects/playwright-automation.md) | Playwright, TypeScript | Modern browser automation and end-to-end testing |
+
+### 4. Test Documentation
+
+| Document | Description |
+|---|---|
+| [Test Case Samples](test-documentation/test-case-samples.md) | Structured test cases with preconditions, steps, and expected results |
+| [Bug Report Samples](test-documentation/bug-report-samples.md) | Sample defect reports with severity, priority, and supporting evidence |
+| [Test Strategy](test-documentation/test-strategy.md) | Sample test strategy covering scope, approach, risks, and approvals |
+
+### 5. Test Execution and Reporting
+
+| Document | Description |
+|---|---|
+| [Sample Execution Report](reports/sample-execution-report.md) | Test execution report template covering results, environment, and evidence |
+
+## Featured Automation Repositories
+
+The following sections will link to standalone automation framework repositories as they are published.
+
+| Framework | Repository |
+|---|---|
+| Selenium Java + Cucumber + TestNG | Coming soon |
+| REST Assured API Automation | Coming soon |
+| Appium Mobile Automation | Coming soon |
+| Playwright Automation | Coming soon |
+
+## Automation Architecture and Engineering Practices
+
+My approach to automation focuses on maintainability, scalability, reusability, and reliable test execution.
+
+Key practices include:
+
+- **Page Object Model (POM):** Separating page-specific interactions from test logic.
+- **BDD with Gherkin:** Describing business scenarios in readable Given-When-Then format.
+- **Data-Driven Testing:** Separating test data from automation logic.
+- **Reusable Utilities:** Centralising common operations, waits, configuration, and helper methods.
+- **API Validation:** Verifying status codes, response bodies, headers, and data.
+- **Mobile Automation:** Validating application behaviour across Android and iOS environments.
+- **Reporting and Logging:** Maintaining execution results, screenshots, logs, and failure evidence.
+- **CI/CD Integration:** Supporting automated execution through build and deployment pipelines.
+
+## My Approach to Quality Engineering
+
+1. Understand business requirements and user journeys.
+2. Identify functional requirements, risks, and test conditions.
+3. Design positive, negative, boundary, and regression scenarios.
+4. Prioritise automation based on stability, repeatability, and business value.
+5. Execute tests and analyse failures with supporting evidence.
+6. Report defects with clear reproduction steps and expected versus actual results.
+7. Maintain and improve automation coverage as the application evolves.
 
 ## Contact
 
-- **GitHub:** https://github.com/Bharma97
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your professional email]
-- **Freelance profile:** [Add your Upwork or other profile URL]
+I'm open to connecting with QA professionals, development teams, recruiters, and organisations looking for QA automation expertise.
+
+- **GitHub:** [Bharma97](https://github.com/Bharma97)
+- **LinkedIn:** [Bharmagowda B S](https://www.linkedin.com/in/bharmagowda-b-s-b45943178/)
+- **Email:** bharmagowdabs06@gmail.com
 
 ---
 
-*Portfolio note: Project pages describe current work or planned demonstrations. Only mark a project as completed after the code has been implemented, executed, reviewed, and published. Do not add employer-confidential code, screenshots, test data, or documents.*
+*This portfolio is continuously evolving as projects, automation implementations, and testing artifacts are developed and published.*

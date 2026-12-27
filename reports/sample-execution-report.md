@@ -1,62 +1,103 @@
 # Sample Test Execution Report
 
-> **Illustrative template only — no tests are claimed as executed in this report. Replace all placeholders with evidence from an actual run.**
+> **Illustrative template only — no tests are claimed as executed. Replace placeholders with evidence from an actual execution.**
 
-## Run information
+## 1. Run Information
 
 | Field | Value |
 |---|---|
-| Project | Selenium Java TestNG Framework |
-| Application | SauceDemo demo application |
-| Build / version | [Record actual version or date] |
-| Environment | [Record actual OS and browser] |
-| Execution date | [YYYY-MM-DD] |
-| Branch / commit | [Git branch and commit SHA] |
-| Executed by | [Name] |
+| Project | Selenium Java Cucumber BDD Framework |
+| Application | SauceDemo |
+| Automation | Selenium WebDriver + Java |
+| BDD | Cucumber + Gherkin |
+| Test Runner | TestNG |
+| Reporting Tool | Allure Report |
+| Build / Version | [Actual version] |
+| Environment | [OS and browser] |
+| Execution Date | [YYYY-MM-DD] |
+| Branch / Commit | [Branch and commit SHA] |
+| Executed By | [Name] |
 
-## Summary
+## 2. Execution Summary
 
 | Metric | Result |
 |---|---:|
-| Total tests | Not recorded |
+| Total Scenarios | Not recorded |
 | Passed | Not recorded |
 | Failed | Not recorded |
 | Skipped | Not recorded |
-| Not run | Not recorded |
+| Pass Percentage | Not recorded |
+| Execution Duration | Not recorded |
 
-## Test results
+*Populate these metrics from the actual execution report.*
 
-| Test ID | Scenario | Status | Defect / evidence |
+## 3. Scenario Execution Results
+
+| Test ID | Feature / Scenario | Status | Evidence |
 |---|---|---|---|
-| WEB-001 | Valid login | Not Run | — |
-| WEB-002 | Invalid login | Not Run | — |
-| WEB-003 | Blank login fields | Not Run | — |
+| WEB-001 | Login with valid credentials | Not Run | — |
+| WEB-002 | Login with invalid credentials | Not Run | — |
+| WEB-003 | Login with blank credentials | Not Run | — |
 | WEB-004 | Add product to cart | Not Run | — |
+| WEB-005 | Remove product from cart | Not Run | — |
+| WEB-006 | Complete checkout workflow | Not Run | — |
 
-## Defects and observations
+## 4. Reporting and Execution Artifacts
 
-Record only issues reproduced during this execution.
+The framework will use third-party reporting tools to generate execution reports.
 
-| ID | Summary | Severity | Status |
+| Artifact | Description |
+|---|---|
+| Allure Report | Interactive test execution report |
+| Cucumber HTML | Feature and scenario execution summary |
+| Cucumber JSON | Machine-readable execution results |
+| Screenshots | Captured failure evidence |
+| Execution Logs | Relevant debugging information |
+| CI/CD Report | GitHub Actions execution result |
+
+### Report Locations
+
+- Allure results: `target/allure-results/`
+- Generated Allure report: `allure-report/`
+- Cucumber HTML report: [Configured output location]
+- Cucumber JSON report: [Configured output location]
+
+### Report Access
+
+- Allure HTML Report: [Add actual report link]
+- Cucumber HTML Report: [Add actual report link]
+- GitHub Actions Run: [Add workflow URL]
+
+## 5. Defects and Observations
+
+Record only defects reproduced during the execution.
+
+| ID | Description | Severity | Status |
 |---|---|---|---|
 | — | No execution data entered | — | — |
 
-## Evidence
+## 6. Failure Analysis
 
-- TestNG report: [Add link or relative path]
-- Screenshots: [Add sanitised evidence]
-- Logs: [Add relevant log reference]
-- CI run: [Add workflow URL]
+For failed scenarios, capture:
 
-## Conclusion
+- Scenario name and failed step
+- Expected versus actual result
+- Exception and stack trace
+- Screenshot at failure
+- Relevant execution logs
+- Reproduction instructions
 
-[Summarise what was tested, what passed or failed, outstanding risks, and whether the agreed exit criteria were met.]
+## 7. Conclusion
 
-## Report integrity checklist
+[Summarise the executed scenarios, passed and failed results, outstanding defects, and whether the agreed exit criteria were met.]
 
-- [ ] Results are from a real test run.
-- [ ] Test totals match the execution report.
-- [ ] Browser, OS, build, and commit are recorded.
-- [ ] Failures have reproducible evidence.
-- [ ] Secrets and personal data are removed.
+## 8. Report Integrity Checklist
+
+- [ ] Results are from an actual test execution.
+- [ ] Scenario totals match the reporting output.
+- [ ] Allure report generated successfully.
+- [ ] Cucumber report generated successfully.
+- [ ] Browser, OS, build and commit recorded.
+- [ ] Failed scenarios include supporting evidence.
+- [ ] Sensitive information removed from screenshots and logs.
 - [ ] Report links are accessible to the intended audience.
